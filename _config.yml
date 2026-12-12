@@ -1,8 +1,10 @@
 theme: jekyll-theme-minimal
 
 
+title: flobophysics
 
 
 # Customization ---
 
-title: flobophysics
+# no show link to repository:
+show_downloads: false
