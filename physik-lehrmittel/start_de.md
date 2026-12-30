@@ -1,6 +1,9 @@
 # Physik-Lehrmittel
 
 
+## Artikel
+- Der [Franck-Hertz-Versuch](./articles/franck-hertz-expt-summary): ein Übersichtsartikel (in englischer Sprache, auch als [PDF](./PDFs/fhexpt_A4+sol.pdf)), 2025
+
 ## Sonstiges
 
 - das [griechische Alphabet mit Schriftlinien](./misc/das-griechische-alphabet-mit-schriftlinien)

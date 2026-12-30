@@ -1,5 +1,8 @@
 # Teaching Physics
 
+## Articles
+- The [Franck-Hertz experiment](./articles/franck-hertz-expt-summary): a summary (available as [PDF](./PDFs/fhexpt_A4+sol.pdf)), 2025
+
 ## Miscellanea
 
 - [The Greek Alphabet with Handwriting Baseline](misc/the-greek-alphabet-with-baseline)
