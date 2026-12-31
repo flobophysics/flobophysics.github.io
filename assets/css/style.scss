@@ -1,0 +1,9 @@
+---
+---
+
+/* Prevent hovering mouse to cause a link go bold */
+@import "{{ site.theme }}";
+a:hover, a:focus {
+  text-decoration: underline;
+  font-weight: inherit;
+}
